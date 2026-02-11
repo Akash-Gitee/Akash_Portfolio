@@ -3,7 +3,7 @@
 A premium, high-performance portfolio showcasing advanced WebGL and WebGPU rendering systems. Built for visual excellence and technical precision.
 
 ## 🚀 Live Demo
-[akash-portfolio.vercel.app](https://akash-portfolio.vercel.app/)
+[akash-portfolio.vercel.app](https://akash-portfolio01.vercel.app/)
 
 ## 🛠️ Technical Stack
 - **Frontend**: React 19, TypeScript

@@ -189,7 +189,7 @@ export const Projects: React.FC<UIProps> = ({ accentColor }) => {
           {projects.map((project) => (
             <motion.div
               key={project.id}
-              className="group relative w-[80vw] md:w-[35vw] shrink-0 h-[68vh] md:h-[75vh] bg-white/5 backdrop-blur-md border border-white/10 p-6 pb-20 flex flex-col gap-4 transition-all hover:bg-black/40 shadow-2xl pointer-events-auto cursor-default overflow-hidden rounded-xl"
+              className="group relative w-[80vw] md:w-[35vw] shrink-0 h-[70vh] md:h-[80vh] bg-white/5 backdrop-blur-md border border-white/10 p-6 pb-10 flex flex-col gap-4 transition-all hover:bg-black/40 shadow-2xl pointer-events-auto cursor-default overflow-hidden rounded-xl"
               whileHover={{ scale: 1.02, borderColor: 'rgba(255,255,255,0.2)' }}
             >
               {/* Title + Number */}
@@ -229,7 +229,7 @@ export const Projects: React.FC<UIProps> = ({ accentColor }) => {
 
               {/* Description */}
               <div className="group/desc cursor-text">
-                <p className="font-inter text-gray-400 text-sm leading-relaxed line-clamp-3 shrink-0 transition-all duration-500 group-hover/desc:text-white group-hover/desc:translate-x-1">
+                <p className="font-inter text-gray-400 text-sm leading-relaxed line-clamp-2 shrink-0 transition-all duration-500 group-hover/desc:text-white group-hover/desc:translate-x-1">
                   {project.description}
                 </p>
               </div>
