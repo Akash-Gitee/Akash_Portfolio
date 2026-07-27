@@ -103,7 +103,7 @@ export const About: React.FC<UIProps> = ({ accentColor }) => {
       <div className="max-w-2xl bg-black/40 backdrop-blur-lg p-8 md:p-12 rounded-sm border-l-2 md:border-l-0 md:border-r-2 border-white/10 shadow-2xl pointer-events-auto">
         <h3 className="font-grotesk text-4xl mb-6 text-white drop-shadow-lg">Graphics Systems Architect</h3>
         <p className="font-inter text-gray-300 mb-6 leading-loose text-lg drop-shadow-md">
-          I am a Graphics Engineer with <span style={{ color: accentColor, transition: 'color 0.5s ease', textShadow: `0 0 15px ${accentColor}` }}>2+ years of experience</span> specializing in real-time rendering and browser-based 3D graphics. With a background in Mathematics from Loyola College, I architect custom rendering engines and GPU-optimized pipelines. Currently, I am a Software Developer at Hexr Factory, where I build production-scale engine architectures using WebGL and WebGPU.
+          I am a Graphics Engineer with <span style={{ color: accentColor, transition: 'color 0.5s ease', textShadow: `0 0 15px ${accentColor}` }}>3 years of experience</span> specializing in real-time rendering and browser-based 3D graphics. With a background in Mathematics from Loyola College, I architect custom rendering engines and GPU-optimized pipelines. Currently, I am a Software Developer at Hexr Factory, where I build production-scale engine architectures using WebGL and WebGPU.
         </p>
         <p className="font-inter text-gray-400 leading-loose drop-shadow-md">
           My expertise spans shader programming in GLSL and WGSL, Physically Based Rendering (PBR), and real-time physics integration with NVIDIA PhysX and Rapier. I am dedicated to pushing the boundaries of web-based 3D, delivering modular graphics systems that solve low-level performance challenges and bridge the gap between technical precision and visual excellence.
@@ -111,7 +111,7 @@ export const About: React.FC<UIProps> = ({ accentColor }) => {
         <div className="mt-10">
           <h4 className="font-grotesk text-sm font-bold mb-4 text-white/30 uppercase tracking-[0.2em]">Skills</h4>
           <div className="flex gap-4 flex-wrap">
-            {['WebGL', 'WebGPU', 'GLSL/WGSL', 'Three.js', 'TypeScript', 'JavaScript', 'PhysX/Rapier', 'PBR', 'Lighting Models', 'HDRI Mapping', 'Scene Graphs', 'GLTF/GLB'].map(tech => (
+            {['WebGL', 'WebGPU', 'GLSL/WGSL', 'Three.js', 'TypeScript', 'JavaScript', 'PhysX/Rapier', 'PBR', 'Lighting Models', 'HDRI Mapping', 'Scene Graphs', 'GLTF/GLB', 'AutoCAD', 'BIM'].map(tech => (
               <span key={tech} className="text-xs font-inter tracking-widest border border-white/20 px-3 py-1 rounded-full uppercase text-gray-400 hover:text-white hover:border-white transition-colors cursor-default backdrop-blur-sm">
                 {tech}
               </span>
